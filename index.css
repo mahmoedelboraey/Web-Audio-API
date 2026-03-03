@@ -1,0 +1,153 @@
+ :root {
+            --brand: rgba(255, 255, 255, 0. 7);
+            --colorprimery: #4f46eb;
+            --bg: rgba(255, 255, 255, 0.06);
+
+        }
+
+        body {
+            background: #0b1220;
+            font-family: Arial, sans-serif;
+            color: white;
+            padding: 40px;
+        }
+
+        .shell {
+            width: min(900px, 96vw);
+            margin: auto;
+        }
+
+        .title {
+            font-size: 18px;
+            margin-bottom: 16px;
+            color: var(--brand);
+        }
+        .palyer {
+            /* position: relative; */
+            border-radius: 18px;
+            overflow: hidden;
+            background: var(--bg);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+            padding: 20px;
+        }
+
+        audio {
+            display: none;
+        }
+
+        .glow {
+            /* position: absolute; */
+            background: radial-gradient(700px 250px at 50% 0%,
+                    rgba(1, 0, 7, 0.25),
+                    transparent);
+        }
+
+        .controls {
+            clear: both;
+            width: 97%;
+            padding: 16px;
+            border-radius: 16px;
+            background: rgba(15, 27, 51, 0.75);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(12px);
+        }
+        .controls:nth-child(n +1){
+            float: left;
+        }
+
+        .progress-wrap input[type="range"] {
+            width: 100%;
+            accent-color: #4f46eb;
+            cursor: pointer;
+        }
+
+        .time {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.65);
+        }
+
+        .lablel {
+            font-size: 12px;
+            margin-left: 10px;
+            color: rgba(255, 255, 255, 0.4);
+        }
+
+        .left {
+            clear: both;
+        }
+
+        #back10,
+        #fwd10,
+        .pill,
+        #playBtn,
+        #muteBtn {
+            float: left;
+            margin: 0px 3px;
+        }
+
+
+
+
+
+        .btn {
+            border: none;
+            background: var(--bg);
+            color: white;
+            padding: 10px 14px;
+            border-radius: 12px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: 0.2s;
+        }
+
+        .btn:hover {
+            background: rgba(255, 255, 255, 0.18);
+            /* up لفوق */
+            transform: translateY(-2px);
+        }
+
+        .btn:active {
+            transform: scale(0.95);
+        }
+
+        .btn.primary {
+            background: linear-gradient(#4f46eb, #6d28d9);
+        }
+
+        .btn.icon {
+            width: 44px;
+            height: 44px;
+            font-size: 18px;
+        }
+
+        .pill {
+            padding: 3px 8px;
+            border-radius: 14px;
+            background: var(--bg);
+            /* because the element over the conter  */
+            overflow: hidden;
+        }
+
+
+        #voluem {
+            width: 90px;
+            accent-color: var(--colorprimery);
+            float: left;
+            transform: translateY(10px);
+        }
+
+
+        select {
+            background: transparent;
+            border: none;
+            color: white;
+            cursor: pointer;
+            padding: 6px;
+            /* الخط بتاع ال option hidden */
+            outline: none;
+        }
+
+        select option {
+            background: #0f1b33;
+        }

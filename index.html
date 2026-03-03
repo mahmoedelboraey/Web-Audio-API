@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+
+<body>
+    <div class="shell">
+        <p class="title">Custom Video Controls Demo</p>
+        <div class="palyer">
+            <div class="glow"></div>
+            <audio id="audio" preload="metadata">
+                <source src="./سورة الإخلاص محمد صديق المنشاوي ترتيل mp3.mp3" type="audio/ogg">
+                Your browser does not support the audio element.
+            </audio>
+            <div class="controls" id="controls">
+                <div class="progress-wrap">
+                    <!-- عشان ال audio بيتحرك ب كسور  -->
+                    <input type="range" name="" step="0.01" id="progress">
+                    <div>
+                        <span class="time" id="time">00:00 / 00:00</span>
+                        <span class="lablel">Grage to seek</span>
+                    </div>
+                </div>
+                <div class="row space">
+                    <div class="left">
+                        <button class="btn primary" id="playBtn" type="button">▶ play</button>
+                        <button class="btn icon" id="back10" type="button">↩</button>
+                        <button class="btn icon" id="fwd10" type="button">↪</button>
+                        <div class="pill" title="volume">
+                            <button class="btn icon " id="muteBtn" type="button">🔊</button>
+                            <input type="range" id="voluem" min="0" max="1" step="0.01" value="1">
+                        </div>
+                        <div class="pill" title="speed">
+                            <span class="label">speed</span>
+                            <select name="" id="speed">
+                                <option value="0.5">0.5</option>
+                                <option value="0.75">0.75</option>
+                                <option value="1" selected>1</option>
+                                <option value="1.25">1.25</option>
+                                <option value="1.5">1.5</option>
+                                <option value="2">2</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+</body>
+
+
+
+
+<script src="audio.js"></script>
+
+</html>
